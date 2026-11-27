@@ -6,4 +6,4 @@ FastAPI-based image generator using retrieval augmented generation.
 ```bash
 pip install -r requirements.txt
 uvicorn app.main:app --reload
-```
+```# image-rag-model
